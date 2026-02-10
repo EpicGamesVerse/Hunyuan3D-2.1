@@ -183,3 +183,15 @@ demo_untextured.glb
 white_mesh_remesh.obj
 hy3dpaint/ckpt/
 
+# ML / training artifacts
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Common experiment output folders
+runs/
+wandb/
+lightning_logs/
+
